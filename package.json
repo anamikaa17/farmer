@@ -1,0 +1,15 @@
+{
+  "name": "sihdata",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "exampleRun.js",
+  "scripts": {
+    "start": "node exampleRun.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongoose": "^8.0.0",
+    "tweetnacl": "^1.0.3"
+  }
+}
